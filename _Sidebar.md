@@ -1,0 +1,17 @@
+* [[Home]]
+* [[Getting Started|Getting-Started]]
+  * [[Inverter Setup|Inverter-Setup]]
+* [[Configuration]]
+* [[MQTT]]
+  * [[Publishes|MQTT-Publishes]]
+  * [[Home Assistant|MQTT-Home-Assistant]]
+* [[FAQ]]
+  * [[Troubleshooting|Troubleshooting]]
+* Technical
+  * [[Inverter Basics|Inverter-Basics]]
+  * [[List of Holding Registers|Holdings]]
+  * [[List of Input Registers|Inputs]]
+  * [[Clock Synchronization|Clock-Synchronization]]
+  * [[TCP Packet Spec|TCP-Packet-Spec]]
+* Dev
+  * [[Release Process|Release-Process]]
